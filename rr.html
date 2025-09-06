@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infographic โรคไมเกรน</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+    <style>
+        body {
+            font-family: 'Kanit', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f7f9fc;
+            color: #333;
+            line-height: 1.6;
+            text-align: center;
+        }
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            background-color: #fff;
+            border-radius: 15px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(45deg, #FF6B6B, #F6C87C);
+            color: white;
+            padding: 40px 20px;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 3.2em;
+            font-weight: 700;
+            text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
+        }
+        .header p {
+            font-size: 1.3em;
+            margin-top: 10px;
+        }
+        .section {
+            padding: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            text-align: left;
+        }
+        .section:nth-child(even) {
+            background-color: #f0f6ff;
+            flex-direction: row-reverse;
+        }
+        .section-content {
+            flex: 1;
+        }
+        .section-image {
+            flex: 1;
+            text-align: center;
+        }
+        .section-image img {
+            max-width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+            transition: transform 0.4s ease;
+        }
+        .section-image img:hover {
+            transform: scale(1.05) rotate(1deg);
+        }
+        h2 {
+            font-size: 2.2em;
+            color: #E74C3C;
+            border-bottom: 4px solid #F6C87C;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        li {
+            background: #fff;
+            border-left: 6px solid #FF6B6B;
+            margin-bottom: 18px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s;
+        }
+        li:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+            background-color: #fff3e6;
+        }
+        .footer {
+            background: linear-gradient(45deg, #F6C87C, #FF6B6B);
+            color: white;
+            padding: 25px;
+            text-align: center;
+            font-size: 1em;
+            font-weight: 600;
+        }
+
+        /* Style สำหรับปุ่มดาวน์โหลด */
+        .download-btn-container {
+            padding: 20px;
+            text-align: center;
+        }
+        .download-btn {
+            background-color: #4CAF50; /* สีเขียว */
+            color: white;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            font-family: 'Kanit', sans-serif;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.3s;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        .download-btn:hover {
+            background-color: #45a049;
+            transform: translateY(-3px);
+        }
+        .download-btn:active {
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container" id="infographic-container">
+        <div class="header">
+            <h1>เข้าใจ "โรคไมเกรน"</h1>
+            <p>เมื่ออาการปวดหัวไม่ใช่เรื่องปกติที่ต้องทน</p>
+        </div>
+        
+        <div class="section">
+            <div class="section-content">
+                <h2>อาการปวดไมเกรน</h2>
+                <ul>
+                    <li>ปวดศีรษะข้างเดียว หรือสองข้างแบบตุบๆ</li>
+                    <li>รู้สึกคลื่นไส้ หรืออาเจียน</li>
+                    <li>ไวต่อแสง, เสียง และกลิ่นที่รุนแรง</li>
+                    <li>อาจมีอาการเตือน เช่น เห็นแสงระยิบระยับก่อนปวด</li>
+                </ul>
+            </div>
+            <div class="section-image">
+                <img src="rr.webp" alt="คนกำลังปวดหัวไมเกรน">
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-content">
+                <h2>ปัจจัยกระตุ้นที่ควรระวัง</h2>
+                <p>ไมเกรนเกิดขึ้นได้จากหลายปัจจัย ทั้งจากภายในและภายนอกร่างกาย</p>
+                <ul>
+                    <li><strong>ความเครียด:</strong> ความวิตกกังวล และการพักผ่อนไม่เพียงพอ</li>
+                    <li><strong>อาหาร:</strong> ชีส, ช็อกโกแลต, ไวน์แดง และคาเฟอีน</li>
+                    <li><strong>ฮอร์โมน:</strong> การเปลี่ยนแปลงของฮอร์โมนในช่วงมีประจำเดือน</li>
+                    <li><strong>สภาพแวดล้อม:</strong> แสงจ้า, เสียงดัง หรือกลิ่นฉุน</li>
+                </ul>
+            </div>
+            <div class="section-image">
+                <img src="rr2.jpg" alt="ปัจจัยกระตุ้นไมเกรน">
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-content">
+                <h2>วิธีการจัดการและป้องกัน</h2>
+                <p>เราสามารถลดความถี่และความรุนแรงของอาการไมเกรนได้ด้วยวิธีเหล่านี้</p>
+                <ul>
+                    <li><strong>การพักผ่อน:</strong> นอนหลับให้เพียงพอและเป็นเวลา</li>
+                    <li><strong>ออกกำลังกาย:</strong> อย่างสม่ำเสมอ เพื่อลดความเครียด</li>
+                    <li><strong>การจัดการความเครียด:</strong> เช่น การทำสมาธิ หรือโยคะ</li>
+                    <li><strong>การจดบันทึก:</strong> สังเกตและหลีกเลี่ยงปัจจัยกระตุ้นส่วนตัว</li>
+                </ul>
+            </div>
+            <div class="section-image">
+                <img src="rr3.webp" alt="วิธีการจัดการกับไมเกรน">
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>แหล่งที่มาข้อมูล: โรงพยาบาลบำรุงราษฎร์, กรมสุขภาพจิต &nbsp;&nbsp;&nbsp;&nbsp; |&nbsp;&nbsp;&nbsp;&nbsp; วิริยะ เชื้อฝั่งชน 5/7 #15</p>
+        </div>
+    </div>
+    
+    <div class="download-btn-container">
+        <button class="download-btn" onclick="downloadInfographic()">ดาวน์โหลด Infographic</button>
+    </div>
+
+    <script>
+        function downloadInfographic() {
+            const container = document.getElementById('infographic-container');
+
+            html2canvas(container, {
+                scale: 2,
+                logging: true,
+                useCORS: true // ใช้สำหรับรูปภาพที่มาจากภายนอก
+            }).then(canvas => {
+                const link = document.createElement('a');
+                link.download = 'infographic-migraine.png';
+                link.href = canvas.toDataURL('image/png');
+                link.click();
+            });
+        }
+    </script>
+</body>
+</html>
